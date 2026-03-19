@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed-dim": "#b4c5ff",
+                        "secondary-fixed-dim": "#eac249",
+                        "on-tertiary": "#082b72",
+                        "primary-fixed": "#ffe088",
+                        "on-background": "#e2e2e2",
+                        "on-primary-fixed-variant": "#574500",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-container": "#554300",
+                        "on-primary": "#3c2f00",
+                        "secondary-fixed": "#ffe08b",
+                        "on-secondary": "#3d2f00",
+                        "error-container": "#93000a",
+                        "surface-dim": "#131313",
+                        "outline-variant": "#4d4635",
+                        "on-surface": "#e2e2e2",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#27438a",
+                        "on-secondary-fixed-variant": "#584400",
+                        "primary-container": "#d4af37",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-surface-variant": "#d0c5af",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e2e2e2",
+                        "inverse-on-surface": "#303030",
+                        "primary": "#f2ca50",
+                        "tertiary": "#bfcdff",
+                        "on-secondary-container": "#352800",
+                        "tertiary-container": "#97b0ff",
+                        "surface-variant": "#353535",
+                        "on-primary-fixed": "#241a00",
+                        "surface-container": "#1f1f1f",
+                        "surface-container-highest": "#353535",
+                        "on-tertiary-fixed": "#00174b",
+                        "surface-bright": "#393939",
+                        "surface-tint": "#e9c349",
+                        "outline": "#99907c",
+                        "inverse-primary": "#735c00",
+                        "background": "#131313",
+                        "tertiary-fixed": "#dbe1ff",
+                        "on-tertiary-container": "#254188",
+                        "secondary-container": "#b08c10",
+                        "surface": "#131313",
+                        "surface-container-low": "#1b1b1b",
+                        "error": "#ffb4ab",
+                        "secondary": "#eac249"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(19, 19, 19, 0.4);
+            backdrop-filter: blur(20px);
+        }
+        .gold-gradient {
+            background: linear-gradient(45deg, #f2ca50, #d4af37);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(242, 202, 80, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<!-- Header / TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-black/40 backdrop-blur-xl flex justify-between items-center px-12 py-6 w-full">
+<div class="font-serif text-2xl tracking-tighter text-yellow-500 uppercase">AURA HORIZON</div>
+<nav class="hidden md:flex items-center space-gap-12 gap-x-12">
+<a class="font-serif text-lg tracking-tight text-gray-300 hover:text-yellow-500 transition-colors duration-500" href="#">Properties</a>
+<a class="font-serif text-lg tracking-tight text-gray-300 hover:text-yellow-500 transition-colors duration-500" href="#">Experience</a>
+<a class="font-serif text-lg tracking-tight text-gray-300 hover:text-yellow-500 transition-colors duration-500" href="#">Our Legacy</a>
+<a class="font-serif text-lg tracking-tight text-yellow-400 font-bold border-b border-yellow-500/50 pb-1 transition-colors duration-500" href="#">Contact</a>
+</nav>
+<button class="bg-primary-container text-on-primary px-8 py-3 font-label text-sm uppercase tracking-widest font-bold gold-gradient">
+            Enquire Now
+        </button>
+</header>
+<main class="pt-32">
+<!-- Hero Section: Editorial Title -->
+<section class="px-12 py-24 md:py-32">
+<div class="max-w-7xl mx-auto">
+<span class="font-label text-xs tracking-[0.4em] text-primary uppercase mb-6 block">Legacy &amp; Governance</span>
+<h1 class="font-headline text-7xl md:text-9xl tracking-tighter leading-none mb-12">Informações <br/><span class="text-primary italic">Institucionais</span></h1>
+<div class="w-full h-px bg-outline-variant/30"></div>
+</div>
+</section>
+<!-- PRIVACIDADE Section -->
+<section class="px-12 py-24 bg-surface-container-low" id="privacidade">
+<div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<h2 class="font-headline text-4xl text-primary sticky top-40 uppercase tracking-tight">Privacidade</h2>
+<p class="font-label text-xs tracking-[0.2em] text-outline mt-4">DATA PROTECTION PROTOCOL</p>
+</div>
+<div class="md:col-span-8 space-y-12 text-on-surface/80 leading-relaxed font-light text-lg">
+<p>A Aura Horizon valoriza a exclusividade e a discrição acima de tudo. Nosso compromisso com a sua privacidade é o alicerce de nossa reputação no mercado de luxo supremo. Esta política detalha como tratamos os dados daqueles que buscam o extraordinário.</p>
+<div class="space-y-6">
+<h3 class="font-headline text-2xl text-on-surface border-l-2 border-primary pl-6">01. Coleta Selecta</h3>
+<p>Coletamos informações apenas para personalizar sua jornada. Seus dados de contato e preferências arquitetônicas são mantidos em ambientes criptografados de grau militar, acessíveis apenas por seu concierge dedicado.</p>
+</div>
+<div class="space-y-6">
+<h3 class="font-headline text-2xl text-on-surface border-l-2 border-primary pl-6">02. Sigilo Absoluto</h3>
+<p>Jamais comercializamos ou compartilhamos perfis de nossos clientes com terceiros. A Aura Horizon opera em um ecossistema fechado, onde a segurança da informação é tratada como um ativo de alto valor.</p>
+</div>
+<div class="space-y-6">
+<h3 class="font-headline text-2xl text-on-surface border-l-2 border-primary pl-6">03. Seus Direitos</h3>
+<p>Em conformidade com a LGPD, garantimos o direito total de acesso, retificação e exclusão definitiva de seus registros de nossa base de dados a qualquer momento, mediante solicitação formal ao nosso DPO.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- TERMOS Section -->
+<section class="px-12 py-24" id="termos">
+<div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-12">
+<div class="md:col-span-8 space-y-12 text-on-surface/80 leading-relaxed font-light text-lg order-2 md:order-1">
+<p>Ao navegar pela plataforma Aura Horizon, você concorda em adentrar um ambiente de propriedade intelectual protegida, onde cada detalhe visual e descritivo é fruto de curadoria artística proprietária.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-4">
+<span class="font-headline text-5xl text-outline-variant/40">01</span>
+<h4 class="font-headline text-xl text-primary">Uso da Plataforma</h4>
+<p class="text-sm">O acesso é restrito a indivíduos em busca de investimentos imobiliários genuínos. O uso de bots ou scrapers para extração de dados é terminantemente proibido.</p>
+</div>
+<div class="space-y-4">
+<span class="font-headline text-5xl text-outline-variant/40">02</span>
+<h4 class="font-headline text-xl text-primary">Propriedade Intelectual</h4>
+<p class="text-sm">Todo o material visual, incluindo renderizações 3D e fotografias aéreas, são de uso exclusivo da Aura Horizon. Reproduções não autorizadas sofrerão sanções legais.</p>
+</div>
+<div class="space-y-4">
+<span class="font-headline text-5xl text-outline-variant/40">03</span>
+<h4 class="font-headline text-xl text-primary">Limitação de Responsabilidade</h4>
+<p class="text-sm">As informações sobre disponibilidades e valores são preliminares e devem ser confirmadas através de nossa equipe de vendas direta.</p>
+</div>
+<div class="space-y-4">
+<span class="font-headline text-5xl text-outline-variant/40">04</span>
+<h4 class="font-headline text-xl text-primary">Modificações</h4>
+<p class="text-sm">A Aura Horizon reserva-se o direito de alterar estes termos sem aviso prévio, mantendo a integridade e o padrão de excelência da marca.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 order-1 md:order-2">
+<h2 class="font-headline text-4xl text-primary md:text-right sticky top-40 uppercase tracking-tight">Termos de Uso</h2>
+<p class="font-label text-xs tracking-[0.2em] text-outline md:text-right mt-4">USAGE CONDITIONS &amp; LEGAL BINDINGS</p>
+</div>
+</div>
+</section>
+<!-- CONTATO Section -->
+<section class="px-12 py-32 bg-surface-container-highest" id="contato">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row gap-24">
+<div class="md:w-1/3">
+<h2 class="font-headline text-5xl mb-8 leading-tight">Inicie Sua <br/><span class="text-primary italic">Jornada</span></h2>
+<p class="text-on-surface-variant font-light mb-12">Nossos especialistas estão à disposição para agendar uma apresentação privada em nosso showroom ou no local de sua preferência.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+<span class="font-label text-sm tracking-widest">+55 13 99999-0000</span>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+<span class="font-label text-sm tracking-widest">concierge@aurahorizon.com</span>
+</div>
+</div>
+</div>
+<div class="md:w-2/3">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16">
+<div class="relative group">
+<label class="block font-label text-[10px] tracking-[0.3em] text-primary uppercase mb-2">Nome Completo</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-primary focus:ring-0 text-on-surface py-3 font-light placeholder:text-outline-variant/60 transition-colors" placeholder="INSIRA SEU NOME" type="text"/>
+</div>
+<div class="relative group">
+<label class="block font-label text-[10px] tracking-[0.3em] text-primary uppercase mb-2">E-mail Corporativo</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-primary focus:ring-0 text-on-surface py-3 font-light placeholder:text-outline-variant/60 transition-colors" placeholder="EMAIL@DOMAIN.COM" type="email"/>
+</div>
+<div class="relative group">
+<label class="block font-label text-[10px] tracking-[0.3em] text-primary uppercase mb-2">Telefone / WhatsApp</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-primary focus:ring-0 text-on-surface py-3 font-light placeholder:text-outline-variant/60 transition-colors" placeholder="+55 (00) 00000-0000" type="tel"/>
+</div>
+<div class="relative group">
+<label class="block font-label text-[10px] tracking-[0.3em] text-primary uppercase mb-2">Assunto</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-primary focus:ring-0 text-on-surface py-3 font-light appearance-none transition-colors">
+<option class="bg-surface">Interesse em Propriedade</option>
+<option class="bg-surface">Parcerias Corporativas</option>
+<option class="bg-surface">Imprensa</option>
+</select>
+</div>
+<div class="md:col-span-2 relative group">
+<label class="block font-label text-[10px] tracking-[0.3em] text-primary uppercase mb-2">Sua Mensagem</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/40 focus:border-primary focus:ring-0 text-on-surface py-3 font-light placeholder:text-outline-variant/60 transition-colors resize-none" placeholder="COMO PODEMOS EXCEDER SUAS EXPECTATIVAS?" rows="4"></textarea>
+</div>
+<div class="md:col-span-2 flex justify-end">
+<button class="group relative flex items-center gap-4 py-4 px-12 border border-primary/30 hover:bg-primary transition-all duration-500 overflow-hidden" type="submit">
+<span class="relative z-10 font-label text-xs tracking-[0.4em] uppercase group-hover:text-on-primary">Enviar Mensagem</span>
+<span class="material-symbols-outlined relative z-10 group-hover:text-on-primary" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- LOCALIZAÇÃO Section -->
+<section class="px-12 py-32" id="localizacao">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-8">
+<div>
+<h2 class="font-headline text-5xl mb-4">O Epicentro do <span class="text-primary italic">Prestígio</span></h2>
+<p class="text-on-surface-variant font-light max-w-xl">Situado em São Vicente, a primeira cidade do Brasil, o Aura Horizon ocupa o ponto mais estratégico da orla, onde o azul do mar encontra o ouro do entardecer.</p>
+</div>
+<div class="text-right">
+<span class="block font-headline text-2xl text-on-surface">São Vicente, SP</span>
+<span class="block font-label text-xs tracking-widest text-outline">LITORAL SUL PAULISTA</span>
+</div>
+</div>
+<div class="relative w-full aspect-[21/9] bg-surface-container-low border border-outline-variant/20 overflow-hidden group">
+<!-- Placeholder Map Image with overlay -->
+<div class="absolute inset-0 grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 bg-cover bg-center" data-alt="Satellite view map of coastal São Vicente city" data-location="São Vicente" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByIxYui60G2ZeeQdjEKcpsNfUhE6MNc6v-gcyjo6nn9HIX_0nZGcrV0p6BEqO0kVqgEHLNlvnsUo7bI6ZevBq0HhGifVokxHuBCIpXvDAa0NF4sOL2JyNfJYQrjjIJmnBvk9qavXnz-_hai_bsczBNRHSOPm9VfH5hoc3wCFMUjYrnGBJeAsb_0jMsp_W7Q0zcCRIrEPdyMgTD_lpPxICrHUKZlVjt2eyLrrtV8s7y8w0GhvEso8W9lm7p9-1pP3HGzUXEv4m76HE')"></div>
+<!-- Map Pin Decoration -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="w-8 h-8 rounded-full border-2 border-primary animate-ping absolute"></div>
+<div class="w-4 h-4 rounded-full bg-primary relative z-10"></div>
+<div class="mt-4 bg-black/80 backdrop-blur-md px-6 py-2 border border-primary/30">
+<span class="font-label text-[10px] tracking-widest uppercase">Aura Horizon Site</span>
+</div>
+</div>
+<!-- Overlay Gradient -->
+<div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-background via-transparent to-background/50"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 mt-24">
+<div class="p-8 border-l border-outline-variant/20">
+<h4 class="font-headline text-lg mb-4 text-primary">Conectividade</h4>
+<p class="text-sm font-light text-on-surface-variant leading-relaxed">Acesso privilegiado às principais vias do litoral e a poucos minutos de helipontos certificados.</p>
+</div>
+<div class="p-8 border-l border-outline-variant/20">
+<h4 class="font-headline text-lg mb-4 text-primary">Lifestyle</h4>
+<p class="text-sm font-light text-on-surface-variant leading-relaxed">Cercado por clubes náuticos de elite, gastronomia internacional e reservas naturais preservadas.</p>
+</div>
+<div class="p-8 border-l border-outline-variant/20">
+<h4 class="font-headline text-lg mb-4 text-primary">Exclusividade</h4>
+<p class="text-sm font-light text-on-surface-variant leading-relaxed">Uma vizinhança selecionada, composta pelos principais nomes do cenário empresarial brasileiro.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-yellow-900/20 bg-[#131313]">
+<div class="max-w-7xl mx-auto px-12 py-24 flex flex-col md:flex-row justify-between items-start">
+<div class="mb-12 md:mb-0">
+<div class="font-serif text-3xl text-yellow-500 mb-8 uppercase tracking-tighter">AURA HORIZON</div>
+<p class="font-sans text-sm tracking-widest text-gray-500 max-w-xs">DEFININDO O NOVO PADRÃO DE LUXO SUPREMO NO LITORAL PAULISTA.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-x-16 gap-y-8">
+<div class="flex flex-col gap-4">
+<span class="font-sans text-xs tracking-[0.3em] text-yellow-600 uppercase mb-4">Empresa</span>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#">Experience</a>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#">Our Legacy</a>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#">Journal</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-sans text-xs tracking-[0.3em] text-yellow-600 uppercase mb-4">Legal</span>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#privacidade">Privacy Policy</a>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#termos">Terms of Use</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-sans text-xs tracking-[0.3em] text-yellow-600 uppercase mb-4">Contato</span>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#contato">Contact</a>
+<a class="font-sans text-sm tracking-widest uppercase text-gray-500 hover:text-white transition-all duration-700 hover:translate-x-1" href="#localizacao">Location</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 pb-12">
+<div class="w-full h-px bg-outline-variant/10 mb-8"></div>
+<p class="font-sans text-[10px] tracking-[0.5em] text-gray-500 uppercase">© 2024 Aura Horizon. All Rights Reserved.</p>
+</div>
+</footer>
+</body></html>

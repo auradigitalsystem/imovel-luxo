@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#27438a",
+              "on-secondary": "#3d2f00",
+              "secondary-fixed-dim": "#eac249",
+              "inverse-primary": "#735c00",
+              "tertiary-fixed-dim": "#b4c5ff",
+              "inverse-surface": "#e2e2e2",
+              "on-primary-fixed-variant": "#574500",
+              "primary": "#f2ca50",
+              "on-primary-fixed": "#241a00",
+              "error": "#ffb4ab",
+              "on-surface": "#e2e2e2",
+              "surface-container-lowest": "#0e0e0e",
+              "secondary-fixed": "#ffe08b",
+              "inverse-on-surface": "#303030",
+              "primary-fixed-dim": "#e9c349",
+              "tertiary": "#bfcdff",
+              "surface-container-highest": "#353535",
+              "outline-variant": "#4d4635",
+              "tertiary-container": "#97b0ff",
+              "primary-fixed": "#ffe088",
+              "on-secondary-fixed-variant": "#584400",
+              "on-tertiary-container": "#254188",
+              "background": "#131313",
+              "surface-tint": "#e9c349",
+              "surface-dim": "#131313",
+              "surface": "#131313",
+              "on-primary": "#3c2f00",
+              "on-error-container": "#ffdad6",
+              "on-background": "#e2e2e2",
+              "on-tertiary-fixed": "#00174b",
+              "error-container": "#93000a",
+              "tertiary-fixed": "#dbe1ff",
+              "on-secondary-fixed": "#241a00",
+              "on-primary-container": "#554300",
+              "outline": "#99907c",
+              "on-secondary-container": "#352800",
+              "on-surface-variant": "#d0c5af",
+              "surface-container": "#1f1f1f",
+              "surface-bright": "#393939",
+              "on-tertiary": "#082b72",
+              "surface-container-low": "#1b1b1b",
+              "secondary": "#eac249",
+              "on-error": "#690005",
+              "surface-variant": "#353535",
+              "surface-container-high": "#2a2a2a",
+              "secondary-container": "#b08c10",
+              "primary-container": "#d4af37"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        body {
+            background-color: #131313;
+            color: #E2E2E2;
+            overflow-x: hidden;
+        }
+        .text-gold-gradient {
+            background: linear-gradient(45deg, #F2CA50, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gold-gradient {
+            background: linear-gradient(45deg, #F2CA50, #D4AF37);
+        }
+        .ghost-border {
+            border: 1px solid rgba(77, 70, 53, 0.2);
+        }
+        .ghost-border:hover {
+            border: 1px solid rgba(242, 202, 80, 1);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131313]/40 backdrop-blur-md flex justify-between items-center px-12 py-6 w-full">
+<div class="font-['Noto_Serif'] text-2xl tracking-tighter text-[#F2CA50]">Aura Horizon</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="font-['Noto_Serif'] uppercase tracking-[0.2em] text-xs text-[#E2E2E2] hover:text-[#F2CA50] transition-colors duration-500" href="#">Lazer</a>
+<a class="font-['Noto_Serif'] uppercase tracking-[0.2em] text-xs text-[#F2CA50] border-b border-[#D4AF37] pb-1" href="#">Decorados</a>
+<a class="font-['Noto_Serif'] uppercase tracking-[0.2em] text-xs text-[#E2E2E2] hover:text-[#F2CA50] transition-colors duration-500" href="#">Segurança</a>
+<a class="font-['Noto_Serif'] uppercase tracking-[0.2em] text-xs text-[#E2E2E2] hover:text-[#F2CA50] transition-colors duration-500" href="#">Simulador</a>
+</div>
+<button class="bg-gold-gradient px-8 py-3 text-on-primary font-label font-bold text-xs uppercase tracking-[0.15em] hover:brightness-110 transition-all">
+            Agendar Visita
+        </button>
+</nav>
+<main class="pt-32">
+<!-- Hero Section: Curated Living -->
+<section class="px-12 mb-24">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-end gap-12">
+<div class="flex-1">
+<span class="text-primary font-label uppercase tracking-[0.3em] text-[10px] mb-4 block">Arquitetura de Sensações</span>
+<h1 class="font-headline text-5xl md:text-8xl leading-[1.1] mb-8 tracking-tighter">
+                        Espaços <br/>
+<span class="italic text-gold-gradient">Atemporais</span>
+</h1>
+</div>
+<div class="w-full md:w-1/3 text-on-surface-variant font-light leading-relaxed pb-2">
+                    Nossos decorados não são apenas simulações de moradia, mas manifestações artísticas de um estilo de vida elevado. Cada textura, sombra e reflexo foi planejado para ressoar com a alma.
+                </div>
+</div>
+</section>
+<!-- Interactive Environment Selector -->
+<section class="w-full bg-surface-container-low py-24 px-4 md:px-12">
+<div class="max-w-[1400px] mx-auto">
+<div class="flex flex-col lg:flex-row gap-1">
+<!-- Sidebar Navigation (The Horizon Scroller inspired) -->
+<div class="lg:w-1/4 flex flex-col justify-center gap-12 pr-12 border-l border-outline-variant/20 mb-12 lg:mb-0">
+<div class="group cursor-pointer">
+<span class="font-headline text-primary text-sm mb-2 block opacity-40 group-hover:opacity-100 transition-opacity">01</span>
+<h3 class="font-headline text-3xl text-primary tracking-tight">Suíte Casal</h3>
+<div class="h-[1px] w-24 bg-primary mt-4"></div>
+</div>
+<div class="group cursor-pointer opacity-40 hover:opacity-100 transition-all duration-500">
+<span class="font-headline text-on-surface text-sm mb-2 block">02</span>
+<h3 class="font-headline text-3xl text-on-surface tracking-tight">Quarto Kids</h3>
+<div class="h-[1px] w-0 group-hover:w-12 bg-outline-variant mt-4 transition-all duration-500"></div>
+</div>
+<div class="group cursor-pointer opacity-40 hover:opacity-100 transition-all duration-500">
+<span class="font-headline text-on-surface text-sm mb-2 block">03</span>
+<h3 class="font-headline text-3xl text-on-surface tracking-tight">Home Office</h3>
+<div class="h-[1px] w-0 group-hover:w-12 bg-outline-variant mt-4 transition-all duration-500"></div>
+</div>
+<div class="group cursor-pointer opacity-40 hover:opacity-100 transition-all duration-500">
+<span class="font-headline text-on-surface text-sm mb-2 block">04</span>
+<h3 class="font-headline text-3xl text-on-surface tracking-tight">Terraço Gourmet</h3>
+<div class="h-[1px] w-0 group-hover:w-12 bg-outline-variant mt-4 transition-all duration-500"></div>
+</div>
+</div>
+<!-- Main Showcase Gallery -->
+<div class="flex-1 relative aspect-[16/10] group overflow-hidden">
+<img alt="Luxury Bedroom" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105" data-alt="Modern luxury master bedroom with gold accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXz90DLaOtaD7KrkHamzokKt0D8YKFE2LB1ZubslFfv_4zKOcStX_D4yXrtV0TCQf2jCjqzD9WUv1SOmhqXCRuqRXUdLqaBNExbj03rQPPv2bhfP6bxUq4GKgtFiRqibfUyo5copVsHpkpYbW1iSD1E7zJQj2I12AyRs-pstoyRpnfBO9OsFCtjkGQkijxQR8SlY4btFyviTf9h_Qv0BNvoDTZOO0ygdjb2wOXIxxv8wumeWL1_gUdawBGqA47q8P_o656xK4SJ7U"/>
+<!-- Overlay Details -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-12 left-12 right-12 flex justify-between items-end">
+<div class="max-w-md">
+<h4 class="font-headline text-2xl mb-2">Refúgio do Amanhecer</h4>
+<p class="text-on-surface-variant text-sm font-light">
+                                    Revestimentos em couro natural e iluminação perimetral que mimetiza o ciclo circadiano. Onde o descanso encontra a sofisticação absoluta.
+                                </p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 flex items-center justify-center ghost-border transition-all">
+<span class="material-symbols-outlined text-on-surface">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center ghost-border transition-all">
+<span class="material-symbols-outlined text-on-surface">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Details Bento Grid -->
+<section class="py-32 px-12 max-w-7xl mx-auto">
+<h2 class="font-headline text-4xl mb-16 text-center italic tracking-widest text-gold-gradient">Curadoria de Detalhes</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-[800px]">
+<!-- Item 1 -->
+<div class="md:col-span-8 bg-surface-container relative overflow-hidden group">
+<img alt="Architectural Detail" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of high end furniture textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQpG26fa2xl3HzpwhgIq_lvzizxAuppmVepIs0EtVIVKaYdJe7Rc1nvgwaakUGyRpSNoZ_8rGyOYX5FzvW2-f0Rs-W9ENo3eg8J021bhdGl2jm9-EGNUIBAY8GRCNZgC0u7ONscbD8a_NahbiVHh5Svam-hPLwVn2O5kimmyaRWV8vgox9mEn1UN4P8vZ9qhuy4B0C-nUKdtmHMCOqeFH45m1rUCix-21TyPEtBtd5u-H3TFqbu66gPCjJ62h_-YyC1Dv3jTZn3i4"/>
+<div class="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-all"></div>
+<div class="absolute top-8 left-8">
+<span class="text-[10px] uppercase tracking-[0.3em] text-primary">Texturas</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="md:col-span-4 bg-surface-container-high p-12 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary mb-6" style="font-variation-settings: 'FILL' 1;">diamond</span>
+<h5 class="font-headline text-xl mb-4">Acabamentos Nobres</h5>
+<p class="text-on-surface-variant text-sm font-light leading-relaxed">Mármore Calacatta Oro em peças únicas, selecionadas pessoalmente na Itália.</p>
+</div>
+<div class="h-[1px] w-full bg-outline-variant/30"></div>
+</div>
+<!-- Item 3 -->
+<div class="md:col-span-4 bg-surface-container-highest p-12 flex flex-col justify-end">
+<h5 class="font-headline text-xl mb-4">Tecnologia Invisível</h5>
+<p class="text-on-surface-variant text-sm font-light leading-relaxed">Automação total via voz e gestos, integrada à arquitetura sem fios aparentes.</p>
+</div>
+<!-- Item 4 -->
+<div class="md:col-span-8 bg-surface-container relative overflow-hidden group">
+<img alt="Gourmet Terrace" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Luxury balcony terrace with sunset view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA58e-iidYtnzI0JMFZqBxHnHyPJHEoKMUMu1B9VKBdADuCxA5xptrU_BdnwPA-0SaENJFFbjXRjLpWhXSfo93KS17sSsSuBtjKNZcBXoY10YPmaAn8ZbKQRHPMk5GiVZ-4K5lxUU6s6vRvFIO-X4fv5ziWbX56Jkhji9D652DS35nfPSkgkFSLpIBz40awXPASpKHlpuMPYoLIYBpCTUqaeq2rTQVBdJtJV2LxGyJ4N7y7w7oxD4CB7FNoQdgnVBLLFXWaHRtr3OQ"/>
+<div class="absolute inset-0 bg-background/20 group-hover:bg-background/0 transition-all"></div>
+<div class="absolute bottom-8 right-8 text-right">
+<span class="text-[10px] uppercase tracking-[0.3em] text-primary">Atmósfera</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 bg-surface flex flex-col items-center text-center px-4">
+<h2 class="font-headline text-3xl md:text-5xl mb-8">Sinta a experiência <br/> <span class="text-gold-gradient">pessoalmente.</span></h2>
+<p class="max-w-xl text-on-surface-variant font-light mb-12">Nossos consultores de luxo estão prontos para guiá-lo em uma jornada sensorial exclusiva através de nossos ambientes decorados.</p>
+<button class="bg-transparent border border-primary/40 hover:border-primary px-12 py-5 text-on-surface font-label font-bold text-xs uppercase tracking-[0.3em] transition-all">
+                Agendar Tour Privado
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-[#4D4635]/20 bg-[#131313] flex flex-col items-center py-20 px-8 w-full">
+<div class="font-['Noto_Serif'] text-3xl text-[#F2CA50] mb-8">Aura Horizon</div>
+<div class="flex flex-wrap justify-center gap-8 mb-12">
+<a class="font-['Manrope'] text-sm tracking-wide text-[#E2E2E2]/60 hover:text-[#F2CA50] transition-colors duration-300" href="#">Privacidade</a>
+<a class="font-['Manrope'] text-sm tracking-wide text-[#E2E2E2]/60 hover:text-[#F2CA50] transition-colors duration-300" href="#">Termos</a>
+<a class="font-['Manrope'] text-sm tracking-wide text-[#E2E2E2]/60 hover:text-[#F2CA50] transition-colors duration-300" href="#">Contato</a>
+<a class="font-['Manrope'] text-sm tracking-wide text-[#E2E2E2]/60 hover:text-[#F2CA50] transition-colors duration-300" href="#">Localização</a>
+</div>
+<div class="text-[#E2E2E2]/30 font-['Manrope'] text-[10px] uppercase tracking-[0.5em]">
+            © 2024 Aura Horizon. All Rights Reserved.
+        </div>
+</footer>
+</body></html>
